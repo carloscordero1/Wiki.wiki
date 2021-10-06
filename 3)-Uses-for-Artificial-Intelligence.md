@@ -9,7 +9,4 @@ Artificial intelligence, defined as intelligence exhibited by machines, has many
 
 [Home](https://github.com/carloscordero1/Wiki/wiki)
 
-
-
-
 [Table of Contents](https://github.com/carloscordero1/Wiki/wiki/Table-of-Contents)
