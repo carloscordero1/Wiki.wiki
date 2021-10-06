@@ -2,6 +2,6 @@
 
 * Person 1
 * Person 2
-* Person 3
+* Carlos Cordero
 * Person 4
 * Person 5
