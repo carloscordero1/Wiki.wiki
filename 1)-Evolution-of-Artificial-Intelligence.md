@@ -1,4 +1,4 @@
-**Key events in the history of artificial intelligence:**
+**Key events in the history of Artificial Intelligence:**
 * **380 BC - late 1600s:** Various mathematicians, theologians, philosophers, professors, and authors mused about mechanical techniques, calculating machines, and numeral systems that all eventually led to the concept of mechanized “human” thought in non-human beings.
 * **1950s:** Many advances in the field of artificial intelligence came to fruition with an upswing in research-based findings in AI by various computer scientists.
 * **1952:** Arthur Samuel, a computer scientist, developed a checkers-playing computer program – the first to independently learn how to play a game.
