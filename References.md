@@ -1,2 +1,3 @@
 * https://en.wikipedia.org/wiki/Artificial_intelligence#Goals    (Carlos)
 * https://en.wikipedia.org/wiki/Applications_of_artificial_intelligence#Search_engines    (Carlos)
+* https://www.g2.com/articles/history-of-artificial-intelligence           (Taylor)
