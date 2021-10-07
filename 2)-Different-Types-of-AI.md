@@ -22,3 +22,4 @@ The most popular example of a limited memory AI is self-driving cars, self-drivi
 ![](https://cdn.motor1.com/images/mgl/VA0z9/s3/tesla-roadster.webp)
 
 ### Theory of Mind
+This is where we take a big leap in the 
