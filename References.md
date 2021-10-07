@@ -3,5 +3,5 @@
 * https://www.brookings.edu/research/how-artificial-intelligence-is-transforming-the-world/ (Carlos)
 * https://www.g2.com/articles/history-of-artificial-intelligence           (Taylor)
 * https://www.pewresearch.org/internet/2018/12/10/artificial-intelligence-and-the-future-of-humans/                (Taylor)
-* https://towardsdatascience.com/advantages-and-disadvantages-of-artificial-intelligence-182a5ef6588c(eyerusalem)
-* https://10xds.com/blog/benefits-of-artificial-intelligence-ai/(eyerusalem)
+* https://towardsdatascience.com/advantages-and-disadvantages-of-artificial-intelligence-182a5ef6588c (eyerusalem)
+* https://10xds.com/blog/benefits-of-artificial-intelligence-ai/  (eyerusalem)
