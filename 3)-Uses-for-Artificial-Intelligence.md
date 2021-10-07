@@ -2,7 +2,7 @@
 Artificial intelligence, defined as intelligence exhibited by machines, has many applications in today's society. More specifically, it is Weak AI, the form of AI where programs are developed to perform specific tasks, that are being utilized for a wide range of activities including medical diagnosis, electronic trading platforms, robot control, and remote sensing. AI has been used to develop and advance numerous fields and industries, including finance, healthcare, education, transportation, and more.
 
 ## Robotics 
-![](https://media.giphy.com/media/229zQPMhE0k7HO7RzM/giphy.gif)
+![Roomba](https://media.giphy.com/media/229zQPMhE0k7HO7RzM/giphy.gif)
 
 
 Industry: Consumer Electronics, Software, Hardware
@@ -16,7 +16,7 @@ The Roomba 980 model uses artificial intelligence to scan room size, identify ob
 
 ## Healthcare
 
-![](https://media.giphy.com/media/KVVgWtScb37USleUB3/giphy.gif)
+![Big Brain](https://media.giphy.com/media/KVVgWtScb37USleUB3/giphy.gif)
 
 Industry: Hospital, Medical Research
 	
@@ -26,6 +26,18 @@ How it's using AI: Massachusetts General Hospital is one of the oldest hospitals
 	
 The programs are currently training with more than 10 billion medical images in radiology and pathology to facilitate faster testing and diagnostic capabilities. The hospital recently completed a pilot system using AI to quickly prescreen patients for pneumothorax, more commonly known as a collapsed lung. The results were promising enough that there are plans to implement the technology in the ER.
 
+## Travel & Transportation
+
+![Google Maps](https://media.giphy.com/media/lOfSzpPeMb9gF2OJ5O/giphy.gif)
+
+Industry: Search Engine, Artificial Intelligence, IT, Video Streaming
+	
+Location: Mountain View, Calif.
+	
+How it's using AI: Google uses AI in a number of areas, but the technology's specific application in Google Maps makes our commutes a little easier. With AI-enabled mapping, the search giant's technology scans road information and uses algorithms to determine the optimal route to take, be it on foot or in a car, bike, bus or train. 
+
+In the near future, Google plans to further advance artificial intelligence in the Maps app by implementing its voice assistant and creating augmented reality maps in real time. 
+ 
 [Home](https://github.com/carloscordero1/Wiki/wiki)
 
 [Table of Contents](https://github.com/carloscordero1/Wiki/wiki/Table-of-Contents)
