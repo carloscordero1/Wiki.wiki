@@ -12,14 +12,14 @@ Reactive AI is the simplest form of AI as its only actions and commands are to r
 
 ## Limited Memory AI
 Limited memory AI is the beginning of AI being able to retain information from past scenarios and further use it to increase its efficiency in future use. Under limited memory AI there are a few different types:  
-1. Reinforcement Learning which is a model that will create more efficient and better predictions based on trial and error overtime by storing data the data and learning from it.
+1. Reinforcement Learning which is a model that will create more efficient and better predictions based on trial and error over time by storing data the data and learning from it.
 2. Long Short-Term Memory (LSTM) which is used for predicting the next element in a sequence for instance market prediction 
 3. Evolutionary Generative Adversarial Networks (E-GAN) which produces something that will evolve over time.    
 
 
-The most popular example of a limited memory AI is self-driving cars, self-driving cars is something that within the last 10-15 years has become very real and over the past few years has become extremely efficient by taking data that it has obtained in real-life scenarios and learning from it.  
+The most popular example of a limited memory AI is self-driving cars, self-driving cars are something that within the last 10-15 years has become very real and over the past few years has become extremely efficient by taking data that it has obtained in real-life scenarios and learning from it.  
 
 ![](https://cdn.motor1.com/images/mgl/VA0z9/s3/tesla-roadster.webp)
 
 ## Theory of Mind
-This is where we take a big leap in the 
+This is where we take a big leap in the field of artificial intelligence. Theory of mind ties in with a Psychology philosophy referring to the ability to identify beliefs, intent, desire, emotion, and knowledge of oneself and others.   
