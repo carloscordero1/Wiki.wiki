@@ -1,4 +1,5 @@
-#Artifical Intelligence(AI) has been around for quite sometime now. AI increasingly becoming a part of our day-to-day lives the scop of innovation and development in AI is enormous and it will continue changing the world in divers ways in the future
+# Benefits and risk of AI
+Artifical Intelligence(AI) has been around for quite sometime now. AI increasingly becoming a part of our day-to-day lives the scop of innovation and development in AI is enormous and it will continue changing the world in divers ways in the future
 below are the 5 most remarkable benefits of Artifical Intelligence that are helping to reshape the world that we know of today
 
 **1.** Automation****
