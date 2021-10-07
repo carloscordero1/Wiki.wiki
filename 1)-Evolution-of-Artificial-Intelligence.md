@@ -15,3 +15,4 @@
 * **AI 2010 to present day:** The current decade has been immensely important for AI innovation. From 2010 onward, artificial intelligence has become embedded in our day-to-day existence. We use smartphones that have voice assistants and computers that have “intelligence” functions.
 
 **Artificial Intelligence and the Future of Humans**
+The experts predicted networked artificial intelligence will amplify human effectiveness
