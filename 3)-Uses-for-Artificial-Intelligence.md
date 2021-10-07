@@ -13,10 +13,18 @@ How it's using AI: That makers of the popular Roomba, iRobot, are back with a ne
 
 The Roomba 980 model uses artificial intelligence to scan room size, identify obstacles and remember the most efficient routes for cleaning. The self-deploying Roomba can also determine how much vacuuming there is to do based on a room's size, and it needs no human assistance to clean floors.
 
-The company completed its first year as a purely consumer-focused business in 2017, pulling in $883.9 million in revenue, and has shipped more than 10 million Roombas since 2002.
 
+## Healthcare
 
+![](https://media.giphy.com/media/KVVgWtScb37USleUB3/giphy.gif)
 
+Industry: Hospital, Medical Research
+	
+Location: Boston
+	
+How it's using AI: Massachusetts General Hospital is one of the oldest hospitals in the world and it has partnered with the computing company NVIDIA to implement AI-powered machines for disease detection, diagnosis, treatment and management processes.
+	
+The programs are currently training with more than 10 billion medical images in radiology and pathology to facilitate faster testing and diagnostic capabilities. The hospital recently completed a pilot system using AI to quickly prescreen patients for pneumothorax, more commonly known as a collapsed lung. The results were promising enough that there are plans to implement the technology in the ER.
 
 [Home](https://github.com/carloscordero1/Wiki/wiki)
 
