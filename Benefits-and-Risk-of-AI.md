@@ -1,20 +1,23 @@
 # Benefits and risk of AI
-Artifical Intelligence(AI) has been around for quite sometime now. AI increasingly becoming a part of our day-to-day lives the scop of innovation and development in AI is enormous and it will continue changing the world in divers ways in the future
-below are the 5 most remarkable benefits of Artifical Intelligence that are helping to reshape the world that we know of today
+Artificial Intelligence(AI) has been around for quite sometime now. AI increasingly becoming a part of our day-to-day lives the scop of innovation and development in AI is enormous and it will continue changing the world in divers ways in the future
+below are the 5 most remarkable benefits of Artificial Intelligence that are helping to reshape the world that we know of today
 
-**1.** Automation****
+![](https://cdn.educba.com/academy/wp-content/uploads/2019/09/Benefits-of-Artificial-Intelligence.jpg)
 
-automation is one of the most commonly cited benefits of AI technology. and it has signifcant impacts on the communication, transportation,consumer products and service industry
+**1. Automation**
 
-**2. **smart decision making ****
+automation is one of the most commonly cited benefits of AI technology. and it has significant impacts on the communication, transportation,
+consumer products and service industry
+
+**2.smart decision making **
 
 AI has always been used for making smarter business decision. AI technology can coordinate data delivery, analyze trends, develop data consistency and quantify uncertainties to make the best decision  for the company.
 
 **3. increased business efficiency **
 
-Artifical intelligence can help to ensure 24-hours service  availability and will deliver the same performance and consistency throughout the day 
+Artificial intelligence can help to ensure 24-hours service  availability and will deliver the same performance and consistency throughout the day 
 
-**4. business continuity **
+**4.business continuity **
 
 AI technology prepares company for any emergency to ensure business continuity also can help organizations to respond to the crisis proactively.
 
@@ -26,6 +29,8 @@ The developments in AI technologies from basic Machine Learning to advanced Deep
 There are many more benefits of Artificial Intelligence that span from space exploration to advancements in defence systems and more. The technology is evolving steadily, and it has the potential to be more intelligent than ever
 
 AS every bright side has a darker version in it. Artificial Intelligence also has some risk let's see some of them
+
+![](https://www.inspiringmeme.com/wp-content/uploads/2018/04/risks-of-artificial-intelligence.jpg)
 
 **1. High Cost Of Creation **
 
