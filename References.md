@@ -5,3 +5,6 @@
 * https://www.pewresearch.org/internet/2018/12/10/artificial-intelligence-and-the-future-of-humans/                (Taylor)
 * https://towardsdatascience.com/advantages-and-disadvantages-of-artificial-intelligence-182a5ef6588c (eyerusalem)
 * https://10xds.com/blog/benefits-of-artificial-intelligence-ai/  (eyerusalem)
+* https://www.arm.com/glossary/smart-devices (Helen)
+* https://www.futurebridge.com/blog/smart-homes-impact-of-artificial-intelligence-in-connected-home/ (Helen)
+* https://www.ongraph.com/news/ways-ai-is-transforming-home-security/ (Helen)
