@@ -4,4 +4,4 @@
 * Mathew Sida-Nguon [GitHub](https://github.com/mathewsida)
 * Carlos Cordero [LinkedIn ](https://www.linkedin.com/in/carlos-cordero-a0aaa1217/) [Github](https://github.com/carloscordero1)
 * Eyerusalem shiferaw(eyuta12) https://github.com/eyuta12
-* Helen Fessahaie  [GitHub] (https://github.com/HelenFess)
+* Helen Fessahaie  [GitHub](https://github.com/HelenFess)
