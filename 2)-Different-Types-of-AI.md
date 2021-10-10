@@ -26,5 +26,3 @@ This is where we take a big leap in the field of artificial intelligence. Theory
 
 ##Self Aware 
 * Hello
-
-`fsf`
