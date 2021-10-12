@@ -15,4 +15,6 @@ As said by The Next Web “AI is synonymous with facial recognition, but the hom
 ![](https://cdn0.tnwcdn.com/wp-content/blogs.dir/1/files/2020/11/future-of-home-security-spotcam-camera-1592x1053.jpg)
 
 *Smart devices are all of the everyday objects made intelligent with advanced compute, including AI and machine learning, and networked to form the internet of things
+
+
 [Home Page](https://github.com/HelenFess/Wiki/wiki)
