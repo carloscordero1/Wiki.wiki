@@ -11,7 +11,8 @@
 
 As said by The Next Web “AI is synonymous with facial recognition, but the home security systems of the future will look beyond our faces to offer protection. AI-powered night vision cameras and home surveillance drones will give users unprecedented visibility of their homes, operating beyond humans' natural capabilities.”
 
+
 ![](https://cdn0.tnwcdn.com/wp-content/blogs.dir/1/files/2020/11/future-of-home-security-spotcam-camera-1592x1053.jpg)
 
 *Smart devices are all of the everyday objects made intelligent with advanced compute, including AI and machine learning, and networked to form the internet of things
-
+[Home Page](https://github.com/HelenFess/Wiki/wiki)
