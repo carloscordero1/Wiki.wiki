@@ -4,7 +4,7 @@ below are the 5 most remarkable benefits of Artificial Intelligence that are hel
 
 ![](https://cdn.educba.com/academy/wp-content/uploads/2019/09/Benefits-of-Artificial-Intelligence.jpg)
 
-**1. Automation**
+## 1. Automation
 
 automation is one of the most commonly cited benefits of AI technology. and it has significant impacts on the communication, transportation,
 consumer products and service industry
