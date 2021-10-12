@@ -7,7 +7,7 @@
 
 ![](https://www.ongraph.com/wp-content/uploads/2019/09/content-2.png)
 
-## 2. *Can artificial intelligence keep your home secure?
+## 2. Can artificial intelligence keep your home secure?
 
 As said by The Next Web “AI is synonymous with facial recognition, but the home security systems of the future will look beyond our faces to offer protection. AI-powered night vision cameras and home surveillance drones will give users unprecedented visibility of their homes, operating beyond humans' natural capabilities.”
 
