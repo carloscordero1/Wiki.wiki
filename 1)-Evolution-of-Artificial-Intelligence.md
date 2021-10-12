@@ -18,3 +18,4 @@
 The experts predicted networked artificial intelligence will amplify human effectiveness
 
 [Home Page](https://github.com/carloscordero1/Wiki/wiki)
+[Table of Contents](https://github.com/carloscordero1/Wiki/wiki/Table-of-Contents)
