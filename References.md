@@ -8,3 +8,7 @@
 * https://www.arm.com/glossary/smart-devices (Helen)
 * https://www.futurebridge.com/blog/smart-homes-impact-of-artificial-intelligence-in-connected-home/ (Helen)
 * https://www.ongraph.com/news/ways-ai-is-transforming-home-security/ (Helen)
+* [https://www.forbes.com/sites/cognitiveworld/2019/06/19/7-types-of-artificial-intelligence/?sh=a935275233ee](https://www.forbes.com/sites/cognitiveworld/2019/06/19/7-types-of-artificial-intelligence/?sh=a935275233ee)(Mathew)
+* [https://www.bmc.com/blogs/artificial-intelligence-types/](https://www.bmc.com/blogs/artificial-intelligence-types/) (Mathew)
+* [https://www.edureka.co/blog/types-of-artificial-intelligence/](https://www.edureka.co/blog/types-of-artificial-intelligence/) (Mathew)
+* [https://searchenterpriseai.techtarget.com/tip/4-main-types-of-AI-explained](https://searchenterpriseai.techtarget.com/tip/4-main-types-of-AI-explained) (Mathew)
