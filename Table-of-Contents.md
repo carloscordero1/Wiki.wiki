@@ -3,10 +3,9 @@
 
 ### [Different Types of AI](https://github.com/carloscordero1/Wiki/wiki/2.-Different-Types-of-AI)
 
-### [Uses for AI ](https://github.com/carloscordero1/Wiki/wiki/Uses-for-Artificial-Intelligence)
+### [Uses for AI ](https://github.com/carloscordero1/Wiki/wiki/3.-Uses-for-Artificial-Intelligence)
  
-### [Home Security for AI](https://github.com/carloscordero1/Wiki/wiki/Home-Security-and-Artificial-Intelligence)
-
+### 
 ### [Benefits and Risk of AI](https://github.com/carloscordero1/Wiki/wiki/Benefits-and-Risk-of-AI)
 
 
