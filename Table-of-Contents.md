@@ -12,6 +12,7 @@
 [Uses for AI ](https://github.com/carloscordero1/Wiki/wiki/Uses-for-Artificial-Intelligence)
  
 ### Home Security and AI
-https://github.com/carloscordero1/Wiki/wiki/4)-Home-Security-and-Artificial-Intelligence
+
+[Home Security for AI](https://github.com/carloscordero1/Wiki/wiki/Home-Security-and-Artificial-Intelligence)
 
 ### Benefits and Risks of AI
