@@ -16,3 +16,4 @@
 
 ## **Artificial Intelligence and the Future of Humans**
 The experts predicted networked artificial intelligence will amplify human effectiveness
+[Home Page]https://github.com/carloscordero1/Wiki/wiki
