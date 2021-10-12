@@ -17,4 +17,4 @@ As said by The Next Web “AI is synonymous with facial recognition, but the hom
 *Smart devices are all of the everyday objects made intelligent with advanced compute, including AI and machine learning, and networked to form the internet of things
 
 
-[Home Page](https://github.com/HelenFess/Wiki/wiki)
+[Home Page](https://github.com/HelenFess)
