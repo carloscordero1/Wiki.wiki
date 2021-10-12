@@ -8,7 +8,8 @@
 [Different Types of AI](https://github.com/carloscordero1/Wiki/wiki/Different-Types-of-AI)
 
 ### Uses for AI
-https://github.com/carloscordero1/Wiki/wiki/3)-Uses-for-Artificial-Intelligence
+
+[Uses for AI ](https://github.com/carloscordero1/Wiki/wiki/Uses-for-Artificial-Intelligence)
  
 ### Home Security and AI
 https://github.com/carloscordero1/Wiki/wiki/4)-Home-Security-and-Artificial-Intelligence
