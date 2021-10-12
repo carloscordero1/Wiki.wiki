@@ -38,7 +38,7 @@ How it's using AI: Google uses AI in several areas, but the technology's specifi
 
 Soon, Google plans to further advance artificial intelligence in the Maps app by implementing its voice assistant and creating augmented reality maps in real-time. 
 
-## National Security 
+
 
 
  
