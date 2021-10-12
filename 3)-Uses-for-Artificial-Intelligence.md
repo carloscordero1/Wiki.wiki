@@ -42,6 +42,5 @@ Soon, Google plans to further advance artificial intelligence in the Maps app by
 
 
  
-## [Home](https://github.com/carloscordero1/Wiki/wiki)
-
-## [Table of Contents](https://github.com/carloscordero1/Wiki/wiki/Table-of-Contents)
+###  [Home](https://github.com/carloscordero1/Wiki/wiki)
+### [Table of Contents](https://github.com/carloscordero1/Wiki/wiki/Table-of-Contents)
