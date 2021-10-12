@@ -18,4 +18,6 @@ As said by The Next Web “AI is synonymous with facial recognition, but the hom
 
 
 [Home Page](https://github.com/HelenFess)
-[TOC] (https://github.com/carloscordero1/Wiki/wiki/Table-of-Contents)
+
+
+[Table of Contents] (https://github.com/carloscordero1/Wiki/wiki/Table-of-Contents)
