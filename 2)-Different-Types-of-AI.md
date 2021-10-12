@@ -30,3 +30,5 @@ This is where we take a big leap in the field of artificial intelligence. Theory
 When it comes to Self Aware AI society can only dream of the thought of this becoming a reality as of now. A self-aware AI is exactly what its name states it is, It is a form of artificial intelligence that is fully capable of self-sufficiency and understanding not only human thoughts, beliefs, desires, etc. like the theory of mind AI. It can also have its own thoughts and feelings much like us as human beings. The thought of self-aware AI scares many as they are afraid of what the AI may do, this may be at the fault of modern-day films such as "I, Robot", "Avengers: Age of Ultron" and many more where we see AI use their self-awareness to harm humanity rather than following their programmed purposes.   
 
 ![](https://filmquarterly.org/wp-content/uploads/2012/07/irobot_featured.jpg)
+
+[Home Page](https://github.com/carloscordero1/Wiki/wiki)
