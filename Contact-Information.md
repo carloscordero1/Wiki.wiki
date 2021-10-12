@@ -1,6 +1,6 @@
 # Contact Information
 
-* Taylor Cha https://github.com/Jimintea
+* Taylor Cha [GitHub](https://github.com/Jimintea)
 * Mathew Sida-Nguon [GitHub](https://github.com/mathewsida)
 * Carlos Cordero [LinkedIn ](https://www.linkedin.com/in/carlos-cordero-a0aaa1217/) [Github](https://github.com/carloscordero1)
 * Eyerusalem shiferaw(eyuta12) https://github.com/eyuta12
