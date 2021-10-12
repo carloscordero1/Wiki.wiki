@@ -15,6 +15,5 @@
 
 [Home Security for AI](https://github.com/carloscordero1/Wiki/wiki/Home-Security-and-Artificial-Intelligence)
 
-### Benefits and Risks of AI
+### [Benefits and Risk of AI](https://github.com/carloscordero1/Wiki/wiki/Benefits-and-Risk-of-AI)
 
-[Benefits and Risk of AI](https://github.com/carloscordero1/Wiki/wiki/Benefits-and-Risk-of-AI)
