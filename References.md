@@ -13,4 +13,6 @@
 * [https://www.edureka.co/blog/types-of-artificial-intelligence/](https://www.edureka.co/blog/types-of-artificial-intelligence/) (Mathew)
 * [https://searchenterpriseai.techtarget.com/tip/4-main-types-of-AI-explained](https://searchenterpriseai.techtarget.com/tip/4-main-types-of-AI-explained) (Mathew)
 
-### [Home Page](https://github.com/carloscordero1/Wiki/wiki)
+
+
+ [Home Page](https://github.com/carloscordero1/Wiki/wiki)
